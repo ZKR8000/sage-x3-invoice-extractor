@@ -1,0 +1,40 @@
+{
+  "case": "global-discount",
+  "description": "A 2 % discount on the whole invoice",
+  "file": "global-discount.pdf",
+  "expected_decision": "review",
+  "expected_codes": [
+    "DOCUMENT_ALLOWANCE"
+  ],
+  "expected_method": "llm+strong-model",
+  "invoice": {
+    "invoice_number": "FA-2026-0050",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "currency": "EUR",
+    "supplier_siren": "123456782",
+    "buyer_siren": "987654324",
+    "order_numbers": [
+      "CF26000123"
+    ],
+    "total_excl_vat": "191.10",
+    "total_vat": "39.00",
+    "total_incl_vat": "230.10",
+    "lines": [
+      {
+        "quantity": "100",
+        "unit_price": "1.25",
+        "net_amount": "125.00",
+        "vat_rate": "20",
+        "order_line": 1000
+      },
+      {
+        "quantity": "2000",
+        "unit_price": "0.035",
+        "net_amount": "70.00",
+        "vat_rate": "20",
+        "order_line": 2000
+      }
+    ]
+  }
+}

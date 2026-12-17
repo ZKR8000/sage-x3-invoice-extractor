@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+dist/
+build/
+data/
+.env
+evaluation/report-*.md
+!evaluation/report-replay.md

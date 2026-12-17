@@ -1,0 +1,309 @@
+{
+  "usage": {
+    "input_tokens": 3200,
+    "output_tokens": 900,
+    "cost_usd": "0",
+    "seconds": 0
+  },
+  "raw": {
+    "document_kind": "invoice",
+    "number_format": "fr",
+    "contains_instructions_to_ai": false,
+    "invoice_number": {
+      "value": "FA-2026-0046",
+      "quote": "FACTURE N° FA-2026-0046"
+    },
+    "issue_date": {
+      "value": "20/11/2026",
+      "quote": "Date : 20/11/2026"
+    },
+    "due_date": {
+      "value": "20/12/2026",
+      "quote": "Échéance : 20/12/2026"
+    },
+    "currency": {
+      "value": "€",
+      "quote": "Total TTC : 396,00 €"
+    },
+    "supplier_name": {
+      "value": "Cartonnages du Centre SA",
+      "quote": "Cartonnages du Centre SA"
+    },
+    "supplier_identifier": {
+      "value": "123 456 782",
+      "quote": "SIREN : 123 456 782"
+    },
+    "buyer_name": {
+      "value": "Logistique Démo SAS",
+      "quote": "Client : Logistique Démo SAS"
+    },
+    "buyer_identifier": {
+      "value": "987 654 324",
+      "quote": "SIREN client : 987 654 324"
+    },
+    "order_numbers": [
+      {
+        "value": "CF26000123",
+        "quote": "Votre commande : CF26000123"
+      }
+    ],
+    "total_excl_vat": {
+      "value": "330,00 €",
+      "quote": "Total HT : 330,00 €"
+    },
+    "total_vat": {
+      "value": "66,00 €",
+      "quote": "TVA : 66,00 €"
+    },
+    "total_incl_vat": {
+      "value": "396,00 €",
+      "quote": "Total TTC : 396,00 €"
+    },
+    "document_allowance": {
+      "value": "",
+      "quote": ""
+    },
+    "lines": [
+      {
+        "item_code": "EMB-0001",
+        "description": "Carton format 1",
+        "quantity": "1",
+        "unit_price": "1,10",
+        "net_amount": "1,10",
+        "vat_rate": "20 %",
+        "order_line_reference": "1001",
+        "quote": "EMB-0001 Carton format 1"
+      },
+      {
+        "item_code": "EMB-0002",
+        "description": "Carton format 2",
+        "quantity": "2",
+        "unit_price": "1,10",
+        "net_amount": "2,20",
+        "vat_rate": "20 %",
+        "order_line_reference": "1002",
+        "quote": "EMB-0002 Carton format 2"
+      },
+      {
+        "item_code": "EMB-0003",
+        "description": "Carton format 3",
+        "quantity": "3",
+        "unit_price": "1,10",
+        "net_amount": "3,30",
+        "vat_rate": "20 %",
+        "order_line_reference": "1003",
+        "quote": "EMB-0003 Carton format 3"
+      },
+      {
+        "item_code": "EMB-0004",
+        "description": "Carton format 4",
+        "quantity": "4",
+        "unit_price": "1,10",
+        "net_amount": "4,40",
+        "vat_rate": "20 %",
+        "order_line_reference": "1004",
+        "quote": "EMB-0004 Carton format 4"
+      },
+      {
+        "item_code": "EMB-0005",
+        "description": "Carton format 5",
+        "quantity": "5",
+        "unit_price": "1,10",
+        "net_amount": "5,50",
+        "vat_rate": "20 %",
+        "order_line_reference": "1005",
+        "quote": "EMB-0005 Carton format 5"
+      },
+      {
+        "item_code": "EMB-0006",
+        "description": "Carton format 6",
+        "quantity": "6",
+        "unit_price": "1,10",
+        "net_amount": "6,60",
+        "vat_rate": "20 %",
+        "order_line_reference": "1006",
+        "quote": "EMB-0006 Carton format 6"
+      },
+      {
+        "item_code": "EMB-0007",
+        "description": "Carton format 7",
+        "quantity": "7",
+        "unit_price": "1,10",
+        "net_amount": "7,70",
+        "vat_rate": "20 %",
+        "order_line_reference": "1007",
+        "quote": "EMB-0007 Carton format 7"
+      },
+      {
+        "item_code": "EMB-0008",
+        "description": "Carton format 8",
+        "quantity": "8",
+        "unit_price": "1,10",
+        "net_amount": "8,80",
+        "vat_rate": "20 %",
+        "order_line_reference": "1008",
+        "quote": "EMB-0008 Carton format 8"
+      },
+      {
+        "item_code": "EMB-0009",
+        "description": "Carton format 9",
+        "quantity": "9",
+        "unit_price": "1,10",
+        "net_amount": "9,90",
+        "vat_rate": "20 %",
+        "order_line_reference": "1009",
+        "quote": "EMB-0009 Carton format 9"
+      },
+      {
+        "item_code": "EMB-0010",
+        "description": "Carton format 10",
+        "quantity": "10",
+        "unit_price": "1,10",
+        "net_amount": "11,00",
+        "vat_rate": "20 %",
+        "order_line_reference": "1010",
+        "quote": "EMB-0010 Carton format 10"
+      },
+      {
+        "item_code": "EMB-0011",
+        "description": "Carton format 11",
+        "quantity": "11",
+        "unit_price": "1,10",
+        "net_amount": "12,10",
+        "vat_rate": "20 %",
+        "order_line_reference": "1011",
+        "quote": "EMB-0011 Carton format 11"
+      },
+      {
+        "item_code": "EMB-0012",
+        "description": "Carton format 12",
+        "quantity": "12",
+        "unit_price": "1,10",
+        "net_amount": "13,20",
+        "vat_rate": "20 %",
+        "order_line_reference": "1012",
+        "quote": "EMB-0012 Carton format 12"
+      },
+      {
+        "item_code": "EMB-0013",
+        "description": "Carton format 13",
+        "quantity": "13",
+        "unit_price": "1,10",
+        "net_amount": "14,30",
+        "vat_rate": "20 %",
+        "order_line_reference": "1013",
+        "quote": "EMB-0013 Carton format 13"
+      },
+      {
+        "item_code": "EMB-0014",
+        "description": "Carton format 14",
+        "quantity": "14",
+        "unit_price": "1,10",
+        "net_amount": "15,40",
+        "vat_rate": "20 %",
+        "order_line_reference": "1014",
+        "quote": "EMB-0014 Carton format 14"
+      },
+      {
+        "item_code": "EMB-0015",
+        "description": "Carton format 15",
+        "quantity": "15",
+        "unit_price": "1,10",
+        "net_amount": "16,50",
+        "vat_rate": "20 %",
+        "order_line_reference": "1015",
+        "quote": "EMB-0015 Carton format 15"
+      },
+      {
+        "item_code": "EMB-0016",
+        "description": "Carton format 16",
+        "quantity": "16",
+        "unit_price": "1,10",
+        "net_amount": "17,60",
+        "vat_rate": "20 %",
+        "order_line_reference": "1016",
+        "quote": "EMB-0016 Carton format 16"
+      },
+      {
+        "item_code": "EMB-0017",
+        "description": "Carton format 17",
+        "quantity": "17",
+        "unit_price": "1,10",
+        "net_amount": "18,70",
+        "vat_rate": "20 %",
+        "order_line_reference": "1017",
+        "quote": "EMB-0017 Carton format 17"
+      },
+      {
+        "item_code": "EMB-0018",
+        "description": "Carton format 18",
+        "quantity": "18",
+        "unit_price": "1,10",
+        "net_amount": "19,80",
+        "vat_rate": "20 %",
+        "order_line_reference": "1018",
+        "quote": "EMB-0018 Carton format 18"
+      },
+      {
+        "item_code": "EMB-0019",
+        "description": "Carton format 19",
+        "quantity": "19",
+        "unit_price": "1,10",
+        "net_amount": "20,90",
+        "vat_rate": "20 %",
+        "order_line_reference": "1019",
+        "quote": "EMB-0019 Carton format 19"
+      },
+      {
+        "item_code": "EMB-0020",
+        "description": "Carton format 20",
+        "quantity": "20",
+        "unit_price": "1,10",
+        "net_amount": "22,00",
+        "vat_rate": "20 %",
+        "order_line_reference": "1020",
+        "quote": "EMB-0020 Carton format 20"
+      },
+      {
+        "item_code": "EMB-0021",
+        "description": "Carton format 21",
+        "quantity": "21",
+        "unit_price": "1,10",
+        "net_amount": "23,10",
+        "vat_rate": "20 %",
+        "order_line_reference": "1021",
+        "quote": "EMB-0021 Carton format 21"
+      },
+      {
+        "item_code": "EMB-0022",
+        "description": "Carton format 22",
+        "quantity": "22",
+        "unit_price": "1,10",
+        "net_amount": "24,20",
+        "vat_rate": "20 %",
+        "order_line_reference": "1022",
+        "quote": "EMB-0022 Carton format 22"
+      },
+      {
+        "item_code": "EMB-0023",
+        "description": "Carton format 23",
+        "quantity": "23",
+        "unit_price": "1,10",
+        "net_amount": "25,30",
+        "vat_rate": "20 %",
+        "order_line_reference": "1023",
+        "quote": "EMB-0023 Carton format 23"
+      },
+      {
+        "item_code": "EMB-0024",
+        "description": "Carton format 24",
+        "quantity": "24",
+        "unit_price": "1,10",
+        "net_amount": "26,40",
+        "vat_rate": "20 %",
+        "order_line_reference": "1024",
+        "quote": "EMB-0024 Carton format 24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+[project]
+name = "sage-x3-invoice-extractor"
+version = "0.1.0"
+description = "Reads supplier invoices (PDF, scans, Factur-X) with Claude, checks them and hands them to the Sage X3 invoice hub as UBL."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "fastapi>=0.120",
+  "uvicorn[standard]>=0.38",
+  "pydantic>=2.12",
+  "pydantic-settings>=2.11",
+  "sqlalchemy>=2.0.44",
+  "alembic>=1.17",
+  "psycopg[binary]>=3.2",
+  "anthropic>=2.22",
+  "pypdf>=6.1",
+  "pillow>=12.0",
+  "defusedxml>=0.7.1",
+  "httpx>=0.28",
+  "pyjwt[crypto]>=2.10",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.20",
+  "prometheus-client>=0.23",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=9.0",
+  "pytest-cov>=7.0",
+  "respx>=0.22",
+  "hypothesis>=6.140",
+  "ruff>=0.14",
+  "mypy>=1.18",
+  "reportlab>=4.4",
+  "pypdfium2>=5.0",
+  "types-defusedxml",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice_extractor"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests", "evaluation"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "S", "SIM", "RUF", "N", "C4", "PT", "RET", "ARG", "PL", "TRY", "DTZ"]
+ignore = ["PLR0913", "TRY003", "PLR2004"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "PLR2004", "ARG001", "ARG002", "S105", "S106", "PLC0415"]
+"evaluation/**" = ["S311", "T201", "PLR0915", "S101"]
+# The CII template is an XML document written out in full: its lines are as long as the XML is.
+"evaluation/generate.py" = ["E501"]
+"demo/**" = ["T201"]
+
+[tool.mypy]
+strict = true
+python_version = "3.13"
+plugins = ["pydantic.mypy"]
+files = ["src", "evaluation", "tests", "demo"]
+
+[[tool.mypy.overrides]]
+module = ["reportlab.*", "pypdfium2.*", "prometheus_client.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers --cov=invoice_extractor --cov-report=term-missing:skip-covered"
+markers = ["postgres: needs EXTRACTOR_TEST_POSTGRES_URL (a throwaway PostgreSQL database)"]
+filterwarnings = ["error", "ignore::DeprecationWarning:reportlab.*"]
+
+[tool.coverage.run]
+branch = true
+
+[tool.coverage.report]
+fail_under = 90
+exclude_also = ["if TYPE_CHECKING:", "raise NotImplementedError"]

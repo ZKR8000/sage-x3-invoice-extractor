@@ -1,0 +1,79 @@
+{
+  "usage": {
+    "input_tokens": 3200,
+    "output_tokens": 900,
+    "cost_usd": "0",
+    "seconds": 0
+  },
+  "raw": {
+    "document_kind": "invoice",
+    "number_format": "en",
+    "contains_instructions_to_ai": false,
+    "invoice_number": {
+      "value": "INV-2026-0045",
+      "quote": "INVOICE No. INV-2026-0045"
+    },
+    "issue_date": {
+      "value": "November 20, 2026",
+      "quote": "Date : November 20, 2026"
+    },
+    "due_date": {
+      "value": "December 20, 2026",
+      "quote": "Due date : December 20, 2026"
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Total incl. VAT : 1,500.00 EUR"
+    },
+    "supplier_name": {
+      "value": "Cartonnages du Centre SA",
+      "quote": "Cartonnages du Centre SA"
+    },
+    "supplier_identifier": {
+      "value": "123 456 782",
+      "quote": "SIREN : 123 456 782"
+    },
+    "buyer_name": {
+      "value": "Logistique Démo SAS",
+      "quote": "Bill to : Logistique Démo SAS"
+    },
+    "buyer_identifier": {
+      "value": "987 654 324",
+      "quote": "SIREN client : 987 654 324"
+    },
+    "order_numbers": [
+      {
+        "value": "CF26000123",
+        "quote": "Your order : CF26000123"
+      }
+    ],
+    "total_excl_vat": {
+      "value": "1,250.00 EUR",
+      "quote": "Total excl. VAT : 1,250.00 EUR"
+    },
+    "total_vat": {
+      "value": "250.00 EUR",
+      "quote": "VAT : 250.00 EUR"
+    },
+    "total_incl_vat": {
+      "value": "1,500.00 EUR",
+      "quote": "Total incl. VAT : 1,500.00 EUR"
+    },
+    "document_allowance": {
+      "value": "",
+      "quote": ""
+    },
+    "lines": [
+      {
+        "item_code": "EMB-0001",
+        "description": "Carton double cannelure 60x40x40",
+        "quantity": "1,000",
+        "unit_price": "1.25",
+        "net_amount": "1,250.00",
+        "vat_rate": "20 %",
+        "order_line_reference": "1000",
+        "quote": "EMB-0001 Carton double cannelure 60x40x40"
+      }
+    ]
+  }
+}

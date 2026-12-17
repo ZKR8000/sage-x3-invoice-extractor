@@ -1,0 +1,33 @@
+{
+  "case": "unknown-vat-rate",
+  "description": "A VAT rate of 7 %, which does not exist in France",
+  "file": "unknown-vat-rate.pdf",
+  "expected_decision": "review",
+  "expected_codes": [
+    "UNKNOWN_VAT_RATE"
+  ],
+  "expected_method": "llm+strong-model",
+  "invoice": {
+    "invoice_number": "FA-2026-0054",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "currency": "EUR",
+    "supplier_siren": "123456782",
+    "buyer_siren": "987654324",
+    "order_numbers": [
+      "CF26000123"
+    ],
+    "total_excl_vat": "125.00",
+    "total_vat": "8.75",
+    "total_incl_vat": "133.75",
+    "lines": [
+      {
+        "quantity": "100",
+        "unit_price": "1.25",
+        "net_amount": "125.00",
+        "vat_rate": "7",
+        "order_line": 1000
+      }
+    ]
+  }
+}

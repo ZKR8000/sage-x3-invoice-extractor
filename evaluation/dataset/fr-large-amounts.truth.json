@@ -1,0 +1,31 @@
+{
+  "case": "fr-large-amounts",
+  "description": "Thousands separators: 12 500,00 and more",
+  "file": "fr-large-amounts.pdf",
+  "expected_decision": "send",
+  "expected_codes": [],
+  "expected_method": "llm",
+  "invoice": {
+    "invoice_number": "FA-2026-0043",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "currency": "EUR",
+    "supplier_siren": "123456782",
+    "buyer_siren": "987654324",
+    "order_numbers": [
+      "CF26000123"
+    ],
+    "total_excl_vat": "12500.00",
+    "total_vat": "2500.00",
+    "total_incl_vat": "15000.00",
+    "lines": [
+      {
+        "quantity": "10000",
+        "unit_price": "1.25",
+        "net_amount": "12500.00",
+        "vat_rate": "20",
+        "order_line": 1000
+      }
+    ]
+  }
+}

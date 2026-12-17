@@ -1,0 +1,79 @@
+{
+  "usage": {
+    "input_tokens": 3200,
+    "output_tokens": 900,
+    "cost_usd": "0",
+    "seconds": 0
+  },
+  "raw": {
+    "document_kind": "invoice",
+    "number_format": "fr",
+    "contains_instructions_to_ai": false,
+    "invoice_number": {
+      "value": "FA-2026-0058",
+      "quote": "FACTURE N° FA-2026-0058"
+    },
+    "issue_date": {
+      "value": "20/11/2026",
+      "quote": "Date : 20/11/2026"
+    },
+    "due_date": {
+      "value": "20/12/2026",
+      "quote": "Échéance : 20/12/2026"
+    },
+    "currency": {
+      "value": "€",
+      "quote": "Total TTC : 446,40 €"
+    },
+    "supplier_name": {
+      "value": "Imprimerie Démo SARL",
+      "quote": "Imprimerie Démo SARL"
+    },
+    "supplier_identifier": {
+      "value": "111 111 118",
+      "quote": "SIREN : 111 111 118"
+    },
+    "buyer_name": {
+      "value": "Logistique Démo SAS",
+      "quote": "Client : Logistique Démo SAS"
+    },
+    "buyer_identifier": {
+      "value": "987 654 324",
+      "quote": "SIREN client : 987 654 324"
+    },
+    "order_numbers": [
+      {
+        "value": "CF26000124",
+        "quote": "Votre commande : CF26000124"
+      }
+    ],
+    "total_excl_vat": {
+      "value": "372,00 €",
+      "quote": "Total HT : 372,00 €"
+    },
+    "total_vat": {
+      "value": "74,40 €",
+      "quote": "TVA : 74,40 €"
+    },
+    "total_incl_vat": {
+      "value": "446,40 €",
+      "quote": "Total TTC : 446,40 €"
+    },
+    "document_allowance": {
+      "value": "",
+      "quote": ""
+    },
+    "lines": [
+      {
+        "item_code": "FLM-0010",
+        "description": "Film étirable 500 mm, rouleau",
+        "quantity": "30",
+        "unit_price": "12,40",
+        "net_amount": "372,00",
+        "vat_rate": "20 %",
+        "order_line_reference": "1000",
+        "quote": "FLM-0010 Film étirable 500 mm, rouleau"
+      }
+    ]
+  }
+}

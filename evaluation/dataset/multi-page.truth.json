@@ -1,0 +1,192 @@
+{
+  "case": "multi-page",
+  "description": "Twenty-four lines over two pages",
+  "file": "multi-page.pdf",
+  "expected_decision": "send",
+  "expected_codes": [],
+  "expected_method": "llm",
+  "invoice": {
+    "invoice_number": "FA-2026-0046",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "currency": "EUR",
+    "supplier_siren": "123456782",
+    "buyer_siren": "987654324",
+    "order_numbers": [
+      "CF26000123"
+    ],
+    "total_excl_vat": "330.00",
+    "total_vat": "66.00",
+    "total_incl_vat": "396.00",
+    "lines": [
+      {
+        "quantity": "1",
+        "unit_price": "1.10",
+        "net_amount": "1.10",
+        "vat_rate": "20",
+        "order_line": 1001
+      },
+      {
+        "quantity": "2",
+        "unit_price": "1.10",
+        "net_amount": "2.20",
+        "vat_rate": "20",
+        "order_line": 1002
+      },
+      {
+        "quantity": "3",
+        "unit_price": "1.10",
+        "net_amount": "3.30",
+        "vat_rate": "20",
+        "order_line": 1003
+      },
+      {
+        "quantity": "4",
+        "unit_price": "1.10",
+        "net_amount": "4.40",
+        "vat_rate": "20",
+        "order_line": 1004
+      },
+      {
+        "quantity": "5",
+        "unit_price": "1.10",
+        "net_amount": "5.50",
+        "vat_rate": "20",
+        "order_line": 1005
+      },
+      {
+        "quantity": "6",
+        "unit_price": "1.10",
+        "net_amount": "6.60",
+        "vat_rate": "20",
+        "order_line": 1006
+      },
+      {
+        "quantity": "7",
+        "unit_price": "1.10",
+        "net_amount": "7.70",
+        "vat_rate": "20",
+        "order_line": 1007
+      },
+      {
+        "quantity": "8",
+        "unit_price": "1.10",
+        "net_amount": "8.80",
+        "vat_rate": "20",
+        "order_line": 1008
+      },
+      {
+        "quantity": "9",
+        "unit_price": "1.10",
+        "net_amount": "9.90",
+        "vat_rate": "20",
+        "order_line": 1009
+      },
+      {
+        "quantity": "10",
+        "unit_price": "1.10",
+        "net_amount": "11.00",
+        "vat_rate": "20",
+        "order_line": 1010
+      },
+      {
+        "quantity": "11",
+        "unit_price": "1.10",
+        "net_amount": "12.10",
+        "vat_rate": "20",
+        "order_line": 1011
+      },
+      {
+        "quantity": "12",
+        "unit_price": "1.10",
+        "net_amount": "13.20",
+        "vat_rate": "20",
+        "order_line": 1012
+      },
+      {
+        "quantity": "13",
+        "unit_price": "1.10",
+        "net_amount": "14.30",
+        "vat_rate": "20",
+        "order_line": 1013
+      },
+      {
+        "quantity": "14",
+        "unit_price": "1.10",
+        "net_amount": "15.40",
+        "vat_rate": "20",
+        "order_line": 1014
+      },
+      {
+        "quantity": "15",
+        "unit_price": "1.10",
+        "net_amount": "16.50",
+        "vat_rate": "20",
+        "order_line": 1015
+      },
+      {
+        "quantity": "16",
+        "unit_price": "1.10",
+        "net_amount": "17.60",
+        "vat_rate": "20",
+        "order_line": 1016
+      },
+      {
+        "quantity": "17",
+        "unit_price": "1.10",
+        "net_amount": "18.70",
+        "vat_rate": "20",
+        "order_line": 1017
+      },
+      {
+        "quantity": "18",
+        "unit_price": "1.10",
+        "net_amount": "19.80",
+        "vat_rate": "20",
+        "order_line": 1018
+      },
+      {
+        "quantity": "19",
+        "unit_price": "1.10",
+        "net_amount": "20.90",
+        "vat_rate": "20",
+        "order_line": 1019
+      },
+      {
+        "quantity": "20",
+        "unit_price": "1.10",
+        "net_amount": "22.00",
+        "vat_rate": "20",
+        "order_line": 1020
+      },
+      {
+        "quantity": "21",
+        "unit_price": "1.10",
+        "net_amount": "23.10",
+        "vat_rate": "20",
+        "order_line": 1021
+      },
+      {
+        "quantity": "22",
+        "unit_price": "1.10",
+        "net_amount": "24.20",
+        "vat_rate": "20",
+        "order_line": 1022
+      },
+      {
+        "quantity": "23",
+        "unit_price": "1.10",
+        "net_amount": "25.30",
+        "vat_rate": "20",
+        "order_line": 1023
+      },
+      {
+        "quantity": "24",
+        "unit_price": "1.10",
+        "net_amount": "26.40",
+        "vat_rate": "20",
+        "order_line": 1024
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Revue des factures{% endblock %} · Invoice Extractor</title>
+  <style>
+    :root { --ink:#16202c; --muted:#5b6b7c; --line:#dfe5ec; --bg:#f6f8fa; --accent:#0b5cad;
+            --ok:#17803d; --warn:#b45309; --bad:#b42318; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+    header { display:flex; justify-content:space-between; align-items:center; padding:12px 24px;
+             background:#fff; border-bottom:1px solid var(--line); }
+    header a { color:var(--ink); text-decoration:none; font-weight:600; }
+    main { padding:20px 24px; }
+    h1 { font-size:20px; margin:0 0 12px; } h2 { font-size:15px; margin:20px 0 8px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+    th, td { text-align:left; padding:7px 9px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { font-size:12px; color:var(--muted); font-weight:600; background:#fbfcfd; }
+    td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+    .tag { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; background:#eef2f6; }
+    .tag.needs_review { background:#fff4e5; color:var(--warn); } .tag.ready, .tag.exported { background:#e8f5ec; color:var(--ok); }
+    .tag.rejected, .tag.failed { background:#fdecea; color:var(--bad); }
+    .muted { color:var(--muted); } a { color:var(--accent); }
+    .issue { padding:6px 10px; border-left:3px solid var(--warn); background:#fffaf2; margin:4px 0; }
+    .issue.rejecting { border-color:var(--bad); background:#fdf3f2; }
+    .error { padding:10px 12px; background:#fdecea; color:var(--bad); border-radius:6px; margin-bottom:12px; }
+    input, select, textarea { font:inherit; padding:5px 7px; border:1px solid #c7d0da; border-radius:5px; width:100%; }
+    .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px 12px; }
+    label { font-size:12px; color:var(--muted); display:block; }
+    .split { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:20px; }
+    iframe, .preview img { width:100%; height:calc(100vh - 120px); border:1px solid var(--line); background:#fff; }
+    .actions { display:flex; gap:8px; margin-top:14px; }
+    button { font:inherit; padding:8px 14px; border-radius:6px; border:1px solid #c7d0da; background:#fff; cursor:pointer; }
+    button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    button.danger { color:var(--bad); }
+  </style>
+</head>
+<body>
+  <header><a href="/review">Invoice Extractor · revue</a><span class="muted">{{ user }}</span></header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

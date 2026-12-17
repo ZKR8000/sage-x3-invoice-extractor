@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}{{ doc.file_name }}{% endblock %}
+{% block content %}
+<h1>{{ doc.file_name }} <span class="tag {{ doc.status.value }}">{{ status_label[doc.status] }}</span></h1>
+<p class="muted">
+  {{ doc.pages }} page(s){% if doc.is_scan %} · scan{% endif %}{% if doc.has_facturx %} · Factur-X{% endif %}
+  · lu par {{ doc.method or "—" }} · coût {{ doc.cost_usd }} USD · déposé par {{ doc.uploaded_by }}
+  {% if doc.reviewed_by %} · revu par {{ doc.reviewed_by }}{% endif %}
+  {% if doc.hub_invoice_id %} · hub : {{ doc.hub_invoice_id }}{% endif %}
+</p>
+{% if error %}<div class="error">{{ error }}</div>{% endif %}
+
+<div class="split">
+  <div class="preview">
+    {% if doc.media_type == "application/pdf" %}
+    <iframe src="/review/{{ doc.id }}/file" title="Document"></iframe>
+    {% else %}<img src="/review/{{ doc.id }}/file" alt="Document">{% endif %}
+  </div>
+  <div>
+    <h2>Points à vérifier</h2>
+    {% for i in doc.issues %}
+      <div class="issue {{ i.severity.value }}"><strong>{{ i.code }}</strong>{% if i.field %} · {{ i.field }}{% endif %}<br>{{ i.message }}</div>
+    {% else %}<p class="muted">Aucun.</p>{% endfor %}
+    {% if doc.last_error %}<p class="muted">Dernière erreur : {{ doc.last_error }}</p>{% endif %}
+
+    {% set editable = doc.status.value == "needs_review" %}
+    <form method="post" action="/review/{{ doc.id }}">
+      <input type="hidden" name="token" value="{{ token }}">
+      <input type="hidden" name="version" value="{{ doc.version }}">
+      <input type="hidden" name="source" value="{{ invoice.source.value if invoice else 'llm' }}">
+      <h2>Facture</h2>
+      <div class="grid">
+        <div><label>Type</label><select name="kind" {% if not editable %}disabled{% endif %}>
+          {% for k in kinds %}<option value="{{ k }}" {% if invoice and invoice.kind.value == k %}selected{% endif %}>{{ k }}</option>{% endfor %}
+        </select></div>
+        <div><label>Numéro</label><input name="invoice_number" value="{{ invoice.invoice_number or '' if invoice else '' }}"></div>
+        <div><label>Date</label><input type="date" name="issue_date" value="{{ invoice.issue_date or '' if invoice else '' }}"></div>
+        <div><label>Échéance</label><input type="date" name="due_date" value="{{ invoice.due_date or '' if invoice else '' }}"></div>
+        <div><label>Fournisseur</label><input name="supplier_name" value="{{ invoice.supplier.name or '' if invoice else '' }}"></div>
+        <div><label>SIREN fournisseur</label><input name="supplier_siren" value="{{ invoice.supplier.siren or '' if invoice else '' }}"></div>
+        <div><label>Client</label><input name="buyer_name" value="{{ invoice.buyer.name or '' if invoice else '' }}"></div>
+        <div><label>SIREN client</label><input name="buyer_siren" value="{{ invoice.buyer.siren or '' if invoice else '' }}"></div>
+        <div><label>Commande(s), séparées par des virgules</label><input name="order_numbers" value="{{ invoice.order_numbers|join(', ') if invoice else '' }}"></div>
+        <div><label>Devise</label><input name="currency" value="{{ invoice.currency or '' if invoice else '' }}"></div>
+        <div><label>Total HT</label><input name="total_excl_vat" value="{{ invoice.total_excl_vat if invoice and invoice.total_excl_vat is not none else '' }}"></div>
+        <div><label>TVA</label><input name="total_vat" value="{{ invoice.total_vat if invoice and invoice.total_vat is not none else '' }}"></div>
+        <div><label>Total TTC</label><input name="total_incl_vat" value="{{ invoice.total_incl_vat if invoice and invoice.total_incl_vat is not none else '' }}"></div>
+        <div><label>Remise globale</label><input name="document_allowance" value="{{ invoice.document_allowance if invoice and invoice.document_allowance is not none else '' }}"></div>
+      </div>
+      {% set lines = invoice.lines if invoice else [] %}
+      <input type="hidden" name="line_count" value="{{ lines|length }}">
+      <h2>Lignes</h2>
+      <table>
+        <tr><th>Article</th><th>Désignation</th><th class="num">Qté</th><th class="num">Prix</th><th class="num">Montant</th><th class="num">TVA %</th><th class="num">Ligne cde</th></tr>
+        {% for l in lines %}{% set n = loop.index %}
+        <tr>
+          <td><input name="line-{{ n }}-item_code" value="{{ l.item_code or '' }}"></td>
+          <td><input name="line-{{ n }}-description" value="{{ l.description or '' }}"></td>
+          <td><input name="line-{{ n }}-quantity" value="{{ l.quantity if l.quantity is not none else '' }}"></td>
+          <td><input name="line-{{ n }}-unit_price" value="{{ l.unit_price if l.unit_price is not none else '' }}"></td>
+          <td><input name="line-{{ n }}-net_amount" value="{{ l.net_amount if l.net_amount is not none else '' }}"></td>
+          <td><input name="line-{{ n }}-vat_rate" value="{{ l.vat_rate if l.vat_rate is not none else '' }}"></td>
+          <td><input name="line-{{ n }}-order_line" value="{{ l.order_line if l.order_line is not none else '' }}"></td>
+        </tr>
+        {% endfor %}
+        {% set n = lines|length + 1 %}
+        <tr class="muted">
+          {% for f in ["item_code", "description", "quantity", "unit_price", "net_amount", "vat_rate", "order_line"] %}
+          <td><input name="line-{{ n }}-{{ f }}" placeholder="{{ 'nouvelle ligne' if loop.first else '' }}"></td>
+          {% endfor %}
+        </tr>
+      </table>
+      <label style="margin-top:12px">Commentaire</label>
+      <textarea name="comment" rows="2">{{ doc.review_comment or '' }}</textarea>
+      {% if editable %}
+      <div class="actions">
+        <button name="action" value="save">Enregistrer et revérifier</button>
+        <button class="primary" name="action" value="approve">Valider et envoyer au hub</button>
+        <button class="danger" name="action" value="reject">Rejeter</button>
+      </div>
+      {% endif %}
+    </form>
+  </div>
+</div>
+{% endblock %}

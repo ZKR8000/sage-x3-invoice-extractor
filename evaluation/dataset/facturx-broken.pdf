@@ -1,0 +1,182 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 11 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 999
+>>
+stream
+Gat%b:QNsq&B4*cMK`4jZHDh3J%'LBKT&/7?spX;Ep9tn_8rm:FrS]H8*p:d4)kg0P_3!/lW::4eRkJI@/YS(!,aPsh_HmGC^2;D7!=>[p7d&^_.<RN'D)-lrBMcg`%YXoC60J*ceA6Be@",E(.F"dX+PV@=M7,r"kgZ*W!mANV/oJ(4@:!Ami2\dincl1:cdJd^^R%R2biK0Xr[+h+JkYq%rXXLhI-`1"f0R;%%dme@(KF*&q6iS#XaObH<g+0C7Y=tEJ&I>Xsn6i=.F;Z7B&oYW,.k-P40km%lD&,_-mXFY8Os4i:Ed;`C[qF7\[hBnl@H1J)1OOCn:UEn-^)L.2"OTBN;W)@#;L-?ac[+g,Zg'^dEa0e\aL<Vs0k,ptFE,n),Nf`8am3);57iMG8KeX/!\&55%+&9H0E"e<ZO+>"JuPk6GEteYaaSA_nC:[P":-lW^M@V2U>]JM=??.FDc5<U0[/j[5G;m^r`neMt.LYq>^X%:rJ1:Z@h(PO?SAm>r,?LBt&>eoI;P+iKRV&i:uUN8sATq1Pn'"2X;>DVQROA=lnDeh]YWjFk!:*Gc`knF6suCptBX_<1.0<G^@m^PCdgh1VNeri[;^>M$%C]S!(W1B&nJ@#/6Uc@koR.t&$o':h`>`>$&EC<gfg&oGYISDp^igGpQP9XSiIR$/3.'nb&AaZ`+6`<C>%ACL2*+U!Sig%e"M.N#!X9O4rI#iYC+ZBV.S:;S_-DpH;M"VndnG:[C`?$V<'k_Zjbg\BJ6/sM)/0$C=&[_h>]?;tWT(q+gp:75"s-.Pg]O'Y:,+k#tmr?Xs\<G/JEk_)c0;^/*-Z>:QM&0^5P$q]NKi?uQ__!#dQf[:f"k2$G:+Xk&]SSni&j-lub<VH<i7H*01YeGq4@+UVp.YhED-PV&sFW]_S6LfU*rn,t_i([Le6[_@1fD(mgK.XdSA(,_i]IeV`o;;EIO#iSga*PfK'dOJjnM<KOb@9)@9nX>?!DS_*ec~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220000101000000\05300\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220000101000000\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Type /EmbeddedFile
+/Length 4575
+>>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+  xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+  xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
+  <rsm:ExchangedDocumentContext><ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter></rsm:ExchangedDocumentContext>
+  <rsm:ExchangedDocument>
+    <ram:ID>FA-2026-0057</ram:ID><ram:TypeCode>380</ram:TypeCode>
+    <ram:IssueDateTime><udt:DateTimeString format="102">20261120</udt:DateTimeString></ram:IssueDateTime>
+  </rsm:ExchangedDocument>
+  <rsm:SupplyChainTradeTransaction>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument><ram:LineID>1</ram:LineID></ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct><ram:SellerAssignedID>EMB-0001</ram:SellerAssignedID><ram:Name>Carton double cannelure 60x40x40</ram:Name></ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:BuyerOrderReferencedDocument><ram:LineID>1000</ram:LineID></ram:BuyerOrderReferencedDocument>
+        <ram:NetPriceProductTradePrice><ram:ChargeAmount>1.25</ram:ChargeAmount></ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="C62">100</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>20</ram:RateApplicablePercent></ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>125.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument><ram:LineID>2</ram:LineID></ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct><ram:SellerAssignedID>ETQ-0003</ram:SellerAssignedID><ram:Name>√âtiquette thermique 100x150</ram:Name></ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:BuyerOrderReferencedDocument><ram:LineID>2000</ram:LineID></ram:BuyerOrderReferencedDocument>
+        <ram:NetPriceProductTradePrice><ram:ChargeAmount>0.035</ram:ChargeAmount></ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="C62">2000</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>20</ram:RateApplicablePercent></ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>70.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:ApplicableHeaderTradeAgreement>
+      <ram:SellerTradeParty><ram:Name>Cartonnages du Centre SA</ram:Name><ram:SpecifiedLegalOrganization><ram:ID schemeID="0002">123456782</ram:ID></ram:SpecifiedLegalOrganization></ram:SellerTradeParty>
+      <ram:BuyerTradeParty><ram:Name>Logistique D√©mo SAS</ram:Name><ram:SpecifiedLegalOrganization><ram:ID schemeID="0002">987654324</ram:ID></ram:SpecifiedLegalOrganization></ram:BuyerTradeParty>
+      <ram:BuyerOrderReferencedDocument><ram:IssuerAssignedID>CF26000123</ram:IssuerAssignedID></ram:BuyerOrderReferencedDocument>
+    </ram:ApplicableHeaderTradeAgreement>
+    <ram:ApplicableHeaderTradeDelivery/>
+    <ram:ApplicableHeaderTradeSettlement>
+      <ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode>
+      <ram:SpecifiedTradePaymentTerms><ram:DueDateDateTime><udt:DateTimeString format="102">20261220</udt:DateTimeString></ram:DueDateDateTime></ram:SpecifiedTradePaymentTerms>
+      <ram:SpecifiedTradeSettlementHeaderMonetarySummation>
+        <ram:LineTotalAmount>195.00</ram:LineTotalAmount>
+        <ram:TaxBasisTotalAmount>195.00</ram:TaxBasisTotalAmount>
+        <ram:TaxTotalAmount currencyID="EUR">39.00</ram:TaxTotalAmount>
+        <ram:GrandTotalAmount>234.00</ram:GrandTotalAmount>
+        <ram:DuePayableAmount>234.00</ram:DuePayableAmount>
+      </ram:SpecifiedTradeSettlementHeaderMonetar
+endstream
+endobj
+10 0 obj
+<<
+/Type /Filespec
+/F (factur\055x\056xml)
+/EF <<
+/F 9 0 R
+>>
+>>
+endobj
+11 0 obj
+<<
+/EmbeddedFiles 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Names [ (factur\055x\056xml) 10 0 R ]
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000001445 00000 n 
+0000001486 00000 n 
+0000001593 00000 n 
+0000001705 00000 n 
+0000001994 00000 n 
+0000006641 00000 n 
+0000006722 00000 n 
+0000006766 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <1c178198fbdfa51b25995d89d4102043> <1c178198fbdfa51b25995d89d4102043> ]
+>>
+startxref
+6827
+%%EOF

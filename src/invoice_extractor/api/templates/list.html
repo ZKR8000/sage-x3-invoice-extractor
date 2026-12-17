@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>À vérifier ({{ to_review|length }})</h1>
+{% if to_review %}
+<table>
+  <tr><th>Fichier</th><th>Facture</th><th>Fournisseur</th><th class="num">Points à voir</th><th>Lu par</th><th>Reçu le</th></tr>
+  {% for d in to_review %}
+  <tr>
+    <td><a href="/review/{{ d.id }}">{{ d.file_name }}</a></td>
+    <td>{{ d.invoice_number or "—" }}</td><td>{{ d.supplier or "—" }}</td>
+    <td class="num">{{ d.issues }}</td><td>{{ d.method or "—" }}</td>
+    <td class="muted">{{ d.created_at.strftime("%d/%m/%Y %H:%M") }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}<p class="muted">Rien à vérifier.</p>{% endif %}
+
+<h2>Derniers documents</h2>
+<table>
+  <tr><th>Fichier</th><th>Statut</th><th>Facture</th><th>Fournisseur</th><th>Lu par</th><th class="num">Coût (USD)</th></tr>
+  {% for d in recent %}
+  <tr>
+    <td><a href="/review/{{ d.id }}">{{ d.file_name }}</a></td>
+    <td><span class="tag {{ d.status.value }}">{{ status_label[d.status] }}</span></td>
+    <td>{{ d.invoice_number or "—" }}</td><td>{{ d.supplier or "—" }}</td>
+    <td>{{ d.method or "—" }}</td><td class="num">{{ d.cost_usd }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

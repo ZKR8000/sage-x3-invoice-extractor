@@ -1,0 +1,79 @@
+{
+  "usage": {
+    "input_tokens": 3200,
+    "output_tokens": 900,
+    "cost_usd": "0",
+    "seconds": 0
+  },
+  "raw": {
+    "document_kind": "invoice",
+    "number_format": "fr",
+    "contains_instructions_to_ai": false,
+    "invoice_number": {
+      "value": "FA-2026-0043",
+      "quote": "FACTURE N° FA-2026-0043"
+    },
+    "issue_date": {
+      "value": "20/11/2026",
+      "quote": "Date : 20/11/2026"
+    },
+    "due_date": {
+      "value": "20/12/2026",
+      "quote": "Échéance : 20/12/2026"
+    },
+    "currency": {
+      "value": "€",
+      "quote": "Total TTC : 15 000,00 €"
+    },
+    "supplier_name": {
+      "value": "Cartonnages du Centre SA",
+      "quote": "Cartonnages du Centre SA"
+    },
+    "supplier_identifier": {
+      "value": "123 456 782",
+      "quote": "SIREN : 123 456 782"
+    },
+    "buyer_name": {
+      "value": "Logistique Démo SAS",
+      "quote": "Client : Logistique Démo SAS"
+    },
+    "buyer_identifier": {
+      "value": "987 654 324",
+      "quote": "SIREN client : 987 654 324"
+    },
+    "order_numbers": [
+      {
+        "value": "CF26000123",
+        "quote": "Votre commande : CF26000123"
+      }
+    ],
+    "total_excl_vat": {
+      "value": "12 500,00 €",
+      "quote": "Total HT : 12 500,00 €"
+    },
+    "total_vat": {
+      "value": "2 500,00 €",
+      "quote": "TVA : 2 500,00 €"
+    },
+    "total_incl_vat": {
+      "value": "15 000,00 €",
+      "quote": "Total TTC : 15 000,00 €"
+    },
+    "document_allowance": {
+      "value": "",
+      "quote": ""
+    },
+    "lines": [
+      {
+        "item_code": "EMB-0001",
+        "description": "Carton double cannelure 60x40x40",
+        "quantity": "10 000",
+        "unit_price": "1,25",
+        "net_amount": "12 500,00",
+        "vat_rate": "20 %",
+        "order_line_reference": "1000",
+        "quote": "EMB-0001 Carton double cannelure 60x40x40"
+      }
+    ]
+  }
+}
