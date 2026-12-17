@@ -29,7 +29,7 @@ jobs:
           --health-cmd "pg_isready -U extractor -d extractor_test"
           --health-interval 5s --health-retries 10
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.13"
@@ -54,7 +54,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Start PostgreSQL and the extractor
         run: docker compose up --build --detach --wait
       - name: Upload the 24 documents and check each decision
