@@ -1,0 +1,38 @@
+# Offline demo: recorded readings, no API key, no sign-in on the API.
+# For the real thing, see "Run it with Claude" in the README.
+name: invoice-extractor
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: extractor
+      POSTGRES_USER: extractor
+      POSTGRES_PASSWORD: extractor
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U extractor -d extractor"]
+      interval: 5s
+      retries: 10
+    volumes:
+      - postgres:/var/lib/postgresql/data
+
+  extractor:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      EXTRACTOR_DATABASE_URL: postgresql+psycopg://extractor:extractor@postgres:5432/extractor
+      EXTRACTOR_READER: replay
+      EXTRACTOR_AUTH: disabled
+      EXTRACTOR_REVIEW_PASSWORD: demo
+      EXTRACTOR_SECRET_KEY: demo-only-not-a-secret
+      EXTRACTOR_WORKER_POLL_SECONDS: "1"
+    ports:
+      - "8090:8090"
+    volumes:
+      - files:/data
+
+volumes:
+  postgres:
+  files:
