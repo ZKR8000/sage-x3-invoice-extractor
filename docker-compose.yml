@@ -4,7 +4,7 @@ name: invoice-extractor
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: extractor
       POSTGRES_USER: extractor
